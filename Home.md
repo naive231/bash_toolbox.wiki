@@ -1,4 +1,4 @@
 # 測試ChatGPT辨識轉盤圖案的能力
 
-![300](https://github.com/user-attachments/assets/dbb93ae6-65ad-439e-9a7d-6c4008c762dc)
+![30x30](https://github.com/user-attachments/assets/dbb93ae6-65ad-439e-9a7d-6c4008c762dc)
 
